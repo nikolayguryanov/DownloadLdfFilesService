@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|d:\\projects\\github\\downloadldffilesservice\\downloadldffilesservice\\downloadldffilesservice\\heartbeat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|solutionrelative:downloadldffilesservice\\heartbeat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadldffilesservice\\clscryptography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|solutionrelative:downloadldffilesservice\\clscryptography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadldffilesservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|solutionrelative:downloadldffilesservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadldffilesservice\\classlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E0E2D1-5B4F-4A7B-8513-295297C7D58E}|downloadLDFFilesService\\downloadLDFFilesService.csproj|solutionrelative:downloadldffilesservice\\classlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 180,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "classLog.cs",
+              "DocumentMoniker": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\classLog.cs",
+              "RelativeDocumentMoniker": "downloadLDFFilesService\\classLog.cs",
+              "ToolTip": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\classLog.cs",
+              "RelativeToolTip": "downloadLDFFilesService\\classLog.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:40:26.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsCryptography.cs",
+              "DocumentMoniker": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\clsCryptography.cs",
+              "RelativeDocumentMoniker": "downloadLDFFilesService\\clsCryptography.cs",
+              "ToolTip": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\clsCryptography.cs",
+              "RelativeToolTip": "downloadLDFFilesService\\clsCryptography.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:40:09.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Heartbeat.cs",
+              "DocumentMoniker": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\Heartbeat.cs",
+              "RelativeDocumentMoniker": "downloadLDFFilesService\\Heartbeat.cs",
+              "ToolTip": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\Heartbeat.cs*",
+              "RelativeToolTip": "downloadLDFFilesService\\Heartbeat.cs*",
+              "ViewState": "AgIAACUAAAAAAAAAAAA/wDEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:39:53.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\Program.cs",
+              "RelativeDocumentMoniker": "downloadLDFFilesService\\Program.cs",
+              "ToolTip": "D:\\Projects\\GitHub\\DownloadLdfFilesService\\downloadLDFFilesService\\downloadLDFFilesService\\Program.cs",
+              "RelativeToolTip": "downloadLDFFilesService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:39:03.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

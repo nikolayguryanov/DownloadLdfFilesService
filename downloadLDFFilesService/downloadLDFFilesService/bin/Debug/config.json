@@ -1,0 +1,11 @@
+{
+    "pathToSofi" : "D:\Test\2",
+    "pathToArchive" : "D:\Test\1",
+    "time" : 1000000,
+    "logsPath" : "D:\Test",
+    "maxSize" : 1000000,
+    "timeFrom" : "10:10",
+    "timeTo" : "23:00",
+    "login" : "ak_j2",
+    "pass" : "AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAu+xdMBW3sk6Z6IaAJq5TigQAAAACAAAAAAAQZgAAAAEAACAAAABb16jxieRwDGy/SdGUq41Y5g2PsBo+IARWwufPOQrmMwAAAAAOgAAAAAIAACAAAABgJOYJiKehc8D9hB+xZw0fwFQvCBeJJPqKKecnHy0THhAAAAAtIH2AcR0Eicoj7dC+HOLpQAAAAG21WuCFQyhXWqMc7GiAvjXlfTi76MbzcWcYxq8znhA4AemgTAyvGstp42lSYxUQJmcbNJJS/jE2fLdbmF+1vQc="
+}
